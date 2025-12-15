@@ -37,7 +37,7 @@ jobs:
           godot -v --export "Windows Desktop" ../build/windows/$EXPORT_NAME.exe
         working-directory: src
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: windows
           path: build/windows
@@ -68,7 +68,7 @@ jobs:
           godot -v --export "macOS Desktop" ../build/macos/$EXPORT_NAME.zip
         working-directory: src
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: macos
           path: build/macos
@@ -99,7 +99,7 @@ jobs:
           godot -v --export "HTML5" ../build/web/index.html
         working-directory: src
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: web
           path: build/web
